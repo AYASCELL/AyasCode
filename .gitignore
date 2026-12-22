@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Local state and agent tooling
+.ayascode/
+.commandcode/
+.vi3ecode/
+AGENTS.md
+$null
+test.html
+
+# Reference repositories and archives
+forcecode/
+opencode/
+opencode-dev/
+opencode-dev.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
